@@ -3,17 +3,17 @@
 
 # Muhammad Hassan Raza
 
-### Cybersecurity | SOC | Digital Forensics | Threat Intelligence | VAPT | OSINT
+### Cybersecurity | SOC | DFIR | Threat Intelligence | VAPT | OSINT
 
 <p>
   <a href="https://www.linkedin.com/in/hassanraza30/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:mhmd.hassanraza@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/thewizard8k">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
@@ -23,24 +23,25 @@
 
 ## About Me
 
-I am a Cybersecurity professional with an academic background in Cyber Security and an interest in defensive security, digital investigations, and threat analysis.
+I am a Cybersecurity professional with an academic background in Cyber Security and a strong interest in defensive security, digital investigations, and threat analysis.
 
-My areas of focus include Security Operations, Digital Forensics and Incident Response (DFIR), Threat Intelligence, Vulnerability Assessment and Penetration Testing (VAPT), and Open-Source Intelligence (OSINT).
+My areas of focus include Security Operations (SOC), Digital Forensics and Incident Response (DFIR), Threat Intelligence, Vulnerability Assessment and Penetration Testing (VAPT), and Open-Source Intelligence (OSINT).
 
-I am continuously developing my technical skills through hands-on learning, security research, and professional development.
+I believe in continuous learning, practical problem-solving, and staying updated with the evolving cybersecurity landscape.
 
-## Areas of Focus
+## Areas of Expertise
 
 - **Security Operations (SOC):** Security monitoring, alert triage, incident analysis, SIEM, EDR, NDR, and SOAR.
 - **Digital Forensics & Incident Response:** Evidence acquisition, forensic examination, Windows artifacts, memory forensics, and incident investigation.
 - **Threat Intelligence:** IOC analysis, threat enrichment, threat hunting, and MITRE ATT&CK.
-- **Vulnerability Assessment & Penetration Testing:** Vulnerability identification, security assessment, and technical reporting.
+- **Vulnerability Assessment & Penetration Testing:** Vulnerability identification, security assessments, and technical reporting.
 - **Open-Source Intelligence:** OSINT investigations, digital footprint analysis, and intelligence gathering.
 - **Governance, Risk & Compliance:** Security controls, risk assessment, compliance, and security audits.
 
 ## Technical Skills & Tools
 
 ### Security Operations & SIEM
+
 <p>
   <img src="https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white"/>
   <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white"/>
@@ -50,6 +51,7 @@ I am continuously developing my technical skills through hands-on learning, secu
 </p>
 
 ### Digital Forensics & Incident Response
+
 <p>
   <img src="https://img.shields.io/badge/Autopsy-333333?style=flat-square"/>
   <img src="https://img.shields.io/badge/FTK_Imager-333333?style=flat-square"/>
@@ -60,6 +62,7 @@ I am continuously developing my technical skills through hands-on learning, secu
 </p>
 
 ### Threat Intelligence & Network Security
+
 <p>
   <img src="https://img.shields.io/badge/MISP-2C3E50?style=flat-square"/>
   <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white"/>
@@ -71,6 +74,7 @@ I am continuously developing my technical skills through hands-on learning, secu
 </p>
 
 ### Network & Endpoint Security
+
 <p>
   <img src="https://img.shields.io/badge/OPNsense-D94F00?style=flat-square"/>
   <img src="https://img.shields.io/badge/pfSense-212121?style=flat-square"/>
@@ -80,6 +84,7 @@ I am continuously developing my technical skills through hands-on learning, secu
 </p>
 
 ### Programming & Operating Systems
+
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
@@ -118,7 +123,7 @@ I am continuously developing my technical skills through hands-on learning, secu
 <a href="mailto:mhmd.hassanraza@gmail.com">Email</a> |
 <a href="https://github.com/thewizard8k">GitHub</a>
 
-<p><i>Committed to continuous learning, practical cybersecurity, and building a more secure digital environment.</i></p>
+<p><i>Continuous learning. Practical security. Stronger digital defense.</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
