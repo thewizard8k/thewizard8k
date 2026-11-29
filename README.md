@@ -1,213 +1,125 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=190&section=header&text=Muhammad%20Hassan%20Raza&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=CYBERSECURITY%20%7C%20DIGITAL%20FORENSICS%20%7C%20THREAT%20INTELLIGENCE&descSize=13&descAlignY=65" width="100%" />
-
 # Muhammad Hassan Raza
 
-### Cybersecurity Professional
+### Cybersecurity | SOC | Digital Forensics | Threat Intelligence | VAPT | OSINT
 
-**SOC | DFIR | Threat Intelligence | VAPT | OSINT**
+<p>
+  <a href="https://www.linkedin.com/in/hassanraza30/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mhmd.hassanraza@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/thewizard8k">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-<br/>
-
-<a href="https://www.linkedin.com/in/hassanraza30/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:mhmd.hassanraza@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/thewizard8k">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=3" width="100%"/>
 
 </div>
-
----
 
 ## About Me
 
-Cybersecurity professional passionate about protecting digital environments, investigating security incidents, and understanding emerging cyber threats.
+I am a Cybersecurity professional with an academic background in Cyber Security and an interest in defensive security, digital investigations, and threat analysis.
 
-My technical interests and experience span **Security Operations (SOC), Digital Forensics & Incident Response (DFIR), Threat Intelligence, Vulnerability Assessment & Penetration Testing (VAPT), and Open-Source Intelligence (OSINT).**
+My areas of focus include Security Operations, Digital Forensics and Incident Response (DFIR), Threat Intelligence, Vulnerability Assessment and Penetration Testing (VAPT), and Open-Source Intelligence (OSINT).
 
-I enjoy exploring security technologies, analyzing threats, investigating digital evidence, and continuously developing practical cybersecurity knowledge.
+I am continuously developing my technical skills through hands-on learning, security research, and professional development.
 
-My goal is to contribute to a stronger security ecosystem through continuous learning, technical research, and defensive security practices.
+## Areas of Focus
 
----
-
-## Areas of Specialization
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Security Operations (SOC)
-
-- SIEM monitoring and log analysis
-- Security alert triage and investigation
-- Incident detection and response
-- Threat hunting and MITRE ATT&CK
-- EDR / NDR / SOAR
-
-</td>
-<td width="50%" valign="top">
-
-### Digital Forensics & Incident Response
-
-- Digital evidence acquisition
-- Windows artifact analysis
-- Memory forensics
-- File system investigation
-- Incident investigation
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Threat Intelligence
-
-- IOC analysis and enrichment
-- Threat actor research
-- Threat hunting
-- Malware intelligence
-- Adversary TTP analysis
-
-</td>
-<td width="50%" valign="top">
-
-### VAPT & OSINT
-
-- Vulnerability assessment
-- Security testing
-- Network reconnaissance
-- Open-source intelligence
-- Information gathering
-
-</td>
-</tr>
-</table>
-
----
+- **Security Operations (SOC):** Security monitoring, alert triage, incident analysis, SIEM, EDR, NDR, and SOAR.
+- **Digital Forensics & Incident Response:** Evidence acquisition, forensic examination, Windows artifacts, memory forensics, and incident investigation.
+- **Threat Intelligence:** IOC analysis, threat enrichment, threat hunting, and MITRE ATT&CK.
+- **Vulnerability Assessment & Penetration Testing:** Vulnerability identification, security assessment, and technical reporting.
+- **Open-Source Intelligence:** OSINT investigations, digital footprint analysis, and intelligence gathering.
+- **Governance, Risk & Compliance:** Security controls, risk assessment, compliance, and security audits.
 
 ## Technical Skills & Tools
 
-<div align="center">
-
-### SIEM & Security Monitoring
-
-<img src="https://img.shields.io/badge/Wazuh-3B7A57?style=for-the-badge&logo=wazuh&logoColor=white" />
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
-<img src="https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white" />
-<img src="https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white" />
-<img src="https://img.shields.io/badge/IBM_QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
+### Security Operations & SIEM
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Elastic_Stack-005571?style=flat-square&logo=elastic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IBM_QRadar-052FAD?style=flat-square&logo=ibm&logoColor=white"/>
+</p>
 
 ### Digital Forensics & Incident Response
+<p>
+  <img src="https://img.shields.io/badge/Autopsy-333333?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FTK_Imager-333333?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Magnet_AXIOM-333333?style=flat-square"/>
+  <img src="https://img.shields.io/badge/X--Ways-333333?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Volatility-333333?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Registry_Explorer-333333?style=flat-square"/>
+</p>
 
-<img src="https://img.shields.io/badge/Autopsy-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FTK_Imager-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Magnet_AXIOM-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/X--Ways-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Volatility-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Registry_Explorer-263238?style=for-the-badge" />
+### Threat Intelligence & Network Security
+<p>
+  <img src="https://img.shields.io/badge/MISP-2C3E50?style=flat-square"/>
+  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AbuseIPDB-222222?style=flat-square"/>
+  <img src="https://img.shields.io/badge/IntelX-222222?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=flat-square"/>
+</p>
 
-### Threat Intelligence & OSINT
+### Network & Endpoint Security
+<p>
+  <img src="https://img.shields.io/badge/OPNsense-D94F00?style=flat-square"/>
+  <img src="https://img.shields.io/badge/pfSense-212121?style=flat-square"/>
+  <img src="https://img.shields.io/badge/EDR-005571?style=flat-square"/>
+  <img src="https://img.shields.io/badge/NDR-005571?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SOAR-005571?style=flat-square"/>
+</p>
 
-<img src="https://img.shields.io/badge/MISP-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white" />
-<img src="https://img.shields.io/badge/AbuseIPDB-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/IntelX-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-D32F2F?style=for-the-badge" />
-
-### Network & Security Technologies
-
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-<img src="https://img.shields.io/badge/Suricata-EF5B2A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OPNsense-D94F00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge" />
-
-### Operating Systems & Scripting
-
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-
-</div>
-
----
-
-## Certifications
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/INE%20Security-eCDFP-0077B5?style=for-the-badge" />
-<img src="https://img.shields.io/badge/National%20CERT-PISF%20Associate-008577?style=for-the-badge" />
-
-</div>
-
-- **eCDFP – Certified Digital Forensics Professional** | INE Security
-- **National CERT Certified PISF Associate** | National CERT
-
----
+### Programming & Operating Systems
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white"/>
+</p>
 
 ## Education
 
-**MS Cyber Security** — Air University *(In Progress)*
+- **MS Cyber Security** — Air University *(In Progress)*
+- **BS Cyber Security** — Air University *(Completed)*
 
-**BS Cyber Security** — Air University *(Completed)*
+## Certifications
 
----
-
-## Areas of Interest
-
-- Blue Team Operations & Detection Engineering
-- Advanced Digital Forensics & Incident Response
-- Cyber Threat Intelligence & OSINT Investigations
-- Vulnerability Research & Security Assessment
-- Malware Analysis & Threat Hunting
-- OT/ICS Cybersecurity
-- Artificial Intelligence in Cybersecurity
-
----
+- **Certified Digital Forensics Professional (eCDFP)** — INE Security
+- **National CERT Certified PISF Associate**
 
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thewizard8k&show_icons=true&hide_border=true&bg_color=0B1220&title_color=00C2A8&icon_color=00C2A8&text_color=E2E8F0&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=thewizard8k&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thewizard8k&layout=compact&hide_border=true&bg_color=0B1220&title_color=00C2A8&text_color=E2E8F0" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thewizard8k&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=thewizard8k&hide_border=true&background=0B1220&ring=00C2A8&fire=00C2A8&currStreakLabel=00C2A8&sideLabels=E2E8F0&dates=94A3B8" />
+<img src="https://streak-stats.demolab.com?user=thewizard8k&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
----
-
-## Let's Connect
-
-Always open to connecting with cybersecurity professionals, researchers, and enthusiasts to exchange knowledge and explore opportunities for technical collaboration.
+## Connect With Me
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/hassanraza30/">
-<img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Hassan%20Raza-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+<a href="https://www.linkedin.com/in/hassanraza30/">LinkedIn</a> |
+<a href="mailto:mhmd.hassanraza@gmail.com">Email</a> |
+<a href="https://github.com/thewizard8k">GitHub</a>
 
-<a href="mailto:mhmd.hassanraza@gmail.com">
-<img src="https://img.shields.io/badge/Email-mhmd.hassanraza%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<p><i>Committed to continuous learning, practical cybersecurity, and building a more secure digital environment.</i></p>
 
-<br/><br/>
-
-**Investigate. Analyze. Defend.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2A8,50:063B4C,100:0B1220&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
 </div>
